@@ -1,0 +1,24 @@
+<?xml version='1.0' encoding='UTF-8'?>
+<manifest>
+  <remote name="fogos-zone-device" fetch="ssh://git@github.com/" sync-c="true" sync-tags="false" />
+  <remove-project name="AOSPA/android_vendor_qcom_opensource_data-ipa-cfg-mgr" path="vendor/qcom/opensource/data-ipa-cfg-mgr-legacy" optional="true" />
+  <project path="device/motorola/fogos" name="fogos-test-zone/android_device_motorola_fogos" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="device/motorola/fogos-kernel" name="fogos-test-zone/android_device_motorola_fogos-kernel" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="device/motorola/sm6375-common" name="fogos-test-zone/android_device_motorola_sm6375-common" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="hardware/dolby" name="fogos-test-zone/hardware_dolby" remote="fogos-zone-device" revision="refs/heads/16" />
+  <project path="hardware/motorola" name="fogos-test-zone/android_hardware_motorola" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="hardware/qcom/display" name="fogos-test-zone/android_hardware_qcom_display" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="hardware/samsung_slsi/nfc" name="fogos-test-zone/android_hardware_samsung_slsi_nfc" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="vendor/aospa-priv" name="fogos-test-zone/priv-key" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="vendor/motorola/fogos" name="fogos-test-zone/proprietary_vendor_motorola_fogos" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="vendor/motorola/motocamera" name="fogos-test-zone/vendor_motorola_motocamera" remote="fogos-zone-device" revision="refs/heads/lineage-24.0" />
+  <project path="vendor/motorola/sm6375-common" name="fogos-test-zone/proprietary_vendor_motorola_sm6375-common" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="vendor/qcom/opensource/audio-hal/primary-hal" name="fogos-test-zone/android_hardware_qcom_audio" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <remove-project name="AOSPA/android_vendor_qcom_opensource_data-ipa-cfg-mgr" path="vendor/qcom/opensource/data-ipa-cfg-mgr" optional="true" />
+  <project name="fogos-test-zone/android_vendor_qcom_opensource_data_ipa_cfg_mgr" path="vendor/qcom/opensource/data-ipa-cfg-mgr" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <project path="vendor/qcom/opensource/dataipa" name="fogos-test-zone/android_vendor_qcom_opensource_dataipa" remote="fogos-zone-device" revision="refs/heads/cnb" />
+  <remove-project name="platform/vendor/qcom-opensource/healthd-ext" path="vendor/qcom/opensource/healthd-ext" optional="true" />
+  <project name="fogos-test-zone/android_vendor_qcom_opensource_healthd-ext" path="vendor/qcom/opensource/healthd-ext" revision="refs/heads/cnb" upstream="refs/heads/android-core.lnx.15.0.r1-rel" remote="fogos-zone-device">
+    <linkfile src="health-vendor-product.mk" dest="vendor/qcom/defs/product-defs/vendor/health_product.mk" />
+  </project>
+</manifest>
