@@ -10,7 +10,6 @@ These overlays configure the Motorola fogos device and the source revisions used
 Use a GitHub account with access to the private fogos-test-zone repositories and an SSH key registered with GitHub.
 
 ```sh
-repo init -u https://github.com/fogos-test-zone/manifest.git -b celerity
 git clone -b cnb git@github.com:fogos-test-zone/local_device_manifest.git .repo/local_manifests
 repo sync -c
 ```
