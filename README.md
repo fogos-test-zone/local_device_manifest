@@ -7,10 +7,20 @@ These overlays configure the Motorola fogos device and the source revisions used
 
 ## Set up the checkout
 
-Use a GitHub account with access to the private fogos-test-zone repositories and an SSH key registered with GitHub.
+Use a GitHub account with access to the private fogos-test-zone repositories. For SSH, register your SSH key with GitHub.
 
 ```sh
 git clone -b cnb git@github.com:fogos-test-zone/local_device_manifest.git .repo/local_manifests
+repo sync -c
+```
+
+For HTTPS, configure Git to use your authenticated GitHub credentials. The following changes the device overlay remote to HTTPS as well.
+
+```sh
+gh auth login --hostname github.com --git-protocol https
+gh auth setup-git --hostname github.com
+git clone -b cnb https://github.com/fogos-test-zone/local_device_manifest.git .repo/local_manifests
+sed -i 's|ssh://git@github.com/|https://github.com/|' .repo/local_manifests/01-device.xml
 repo sync -c
 ```
 
