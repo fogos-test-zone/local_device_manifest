@@ -30,11 +30,4 @@ The Android checkout uses the fogos kernel prebuilts. The standalone Sedona kern
 
 ## Build compatibility
 
-`03-build-compat.xml` pins Settings and PenguinSystemUI to revisions compatible with the fogos framework fork. After syncing, apply the compatibility patches from the Android checkout root:
-
-```sh
-manifest_dir="$PWD/.repo/local_manifests"
-git -C hardware/qcom/wlan am "$manifest_dir/patches/wlan.patch"
-git -C vendor/qcom/common am "$manifest_dir/patches/gps.patch"
-git -C vendor/qcom/opensource/softap am "$manifest_dir/patches/softap.patch"
-```
+`03-build-compat.xml` pins compatible Settings and PenguinSystemUI revisions. The WLAN, GPS, and SoftAP fixes sync directly from the forks listed in `02-source.xml`.

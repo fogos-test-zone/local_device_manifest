@@ -23,4 +23,10 @@
   </project>
   <remove-project name="Project-PenguinOS/vendor_qcom_opensource_power" path="vendor/qcom/opensource/power" optional="true" />
   <project name="fogos-test-zone/vendor_qcom_opensource_power" path="vendor/qcom/opensource/power" remote="fogos-zone-source" revision="refs/heads/celerity" />
+  <remove-project name="AOSPA/android_hardware_qcom_wlan" path="hardware/qcom/wlan" optional="true" />
+  <project name="fogos-test-zone/android_hardware_qcom_wlan" path="hardware/qcom/wlan" remote="fogos-zone-source" revision="refs/heads/calcite" />
+  <remove-project name="Project-PenguinOS/vendor_qcom_common" path="vendor/qcom/common" optional="true" />
+  <project name="fogos-test-zone/vendor_qcom_common" path="vendor/qcom/common" remote="fogos-zone-source" revision="refs/heads/celerity" />
+  <remove-project name="AOSPA/android_system_qcom" path="vendor/qcom/opensource/softap" optional="true" />
+  <project name="fogos-test-zone/android_system_qcom" path="vendor/qcom/opensource/softap" remote="fogos-zone-source" revision="refs/heads/calcite" />
 </manifest>
