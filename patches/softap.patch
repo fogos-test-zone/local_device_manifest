@@ -1,0 +1,32 @@
+From d5ebbb641bbb4242fe320b085b07cb8ad113790d Mon Sep 17 00:00:00 2001
+From: missrais <miss_rais@proton.me>
+Date: Wed, 2 Dec 2026 14:21:23 +0000
+Subject: [PATCH] softap: Use the Motorola SDK library on fogos
+
+---
+ softap/sdk/Android.mk | 2 ++
+ 1 file changed, 2 insertions(+)
+
+diff --git a/softap/sdk/Android.mk b/softap/sdk/Android.mk
+index 58e0f8b..1bcbfb7 100755
+--- a/softap/sdk/Android.mk
++++ b/softap/sdk/Android.mk
+@@ -2,6 +2,7 @@
+ 
+ LOCAL_PATH := $(call my-dir)
+ 
++ifneq ($(TARGET_PRODUCT),aospa_fogos)
+ include $(CLEAR_VARS)
+ 
+ LOCAL_C_INCLUDES := $(TOP)/hardware/libhardware_legacy/wifi $(TOP)/external/libnl/include $(TOP)/external/wpa_supplicant_8/wpa_supplicant/src/drivers
+@@ -67,6 +68,7 @@ LOCAL_SHARED_LIBRARIES := libnetutils libutils libbinder libcutils libhardware_l
+ LOCAL_HEADER_LIBRARIES := libcutils_headers
+ 
+ include $(BUILD_SHARED_LIBRARY)
++endif
+ 
+ include $(CLEAR_VARS)
+ LOCAL_MODULE := libqsap_headers
+-- 
+2.34.1
+

@@ -1,0 +1,27 @@
+From fe3b61210638d8b0dacabd9395bf2f93bc32ab79 Mon Sep 17 00:00:00 2001
+From: missrais <miss_rais@proton.me>
+Date: Wed, 2 Dec 2026 14:21:23 +0000
+Subject: [PATCH] wlan: Skip the duplicate Make driver library on fogos
+
+---
+ qcwcn/wpa_supplicant_8_lib/Android.mk | 3 +++
+ 1 file changed, 3 insertions(+)
+
+diff --git a/qcwcn/wpa_supplicant_8_lib/Android.mk b/qcwcn/wpa_supplicant_8_lib/Android.mk
+index 45661cd..b0cf265 100644
+--- a/qcwcn/wpa_supplicant_8_lib/Android.mk
++++ b/qcwcn/wpa_supplicant_8_lib/Android.mk
+@@ -1,3 +1,4 @@
++ifneq ($(TARGET_PRODUCT),aospa_fogos)
+ #
+ # Copyright (C) 2008 The Android Open Source Project
+ #
+@@ -78,3 +79,5 @@ include $(BUILD_STATIC_LIBRARY)
+ ########################
+ 
+ endif
++
++endif
+-- 
+2.34.1
+

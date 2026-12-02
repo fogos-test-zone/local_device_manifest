@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <extend-project name="Project-PenguinOS/packages_apps_Settings" path="packages/apps/Settings" revision="fd0d46cd4f42d780086c9ad9bbe559c5b4775545" upstream="refs/heads/celerity" />
+  <extend-project name="Project-PenguinOS/penguin_packages_apps_PenguinSystemUI" path="packages/apps/PenguinSystemUI" revision="22e67b0a437a65c07cfb918dfbf4883006ff2484" upstream="refs/heads/celerity" />
+</manifest>

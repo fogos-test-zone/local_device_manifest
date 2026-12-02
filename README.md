@@ -27,3 +27,14 @@ repo sync -c
 For an existing checkout, back up its local manifests and install these two XML files in `.repo/local_manifests/`. Remove overlapping mappings from any existing `forks.xml` or Barista-generated `baristablend.xml` before syncing. If the build's Barista recipe regenerates conflicting entries, update that recipe to use the same repositories and branches as these overlays.
 
 The Android checkout uses the fogos kernel prebuilts. The standalone Sedona kernel source is in [kernel_motorola_sm6375-6.1](https://github.com/fogos-test-zone/kernel_motorola_sm6375-6.1/tree/cnb).
+
+## Build compatibility
+
+`03-build-compat.xml` pins Settings and PenguinSystemUI to revisions compatible with the fogos framework fork. After syncing, apply the compatibility patches from the Android checkout root:
+
+```sh
+manifest_dir="$PWD/.repo/local_manifests"
+git -C hardware/qcom/wlan am "$manifest_dir/patches/wlan.patch"
+git -C vendor/qcom/common am "$manifest_dir/patches/gps.patch"
+git -C vendor/qcom/opensource/softap am "$manifest_dir/patches/softap.patch"
+```
